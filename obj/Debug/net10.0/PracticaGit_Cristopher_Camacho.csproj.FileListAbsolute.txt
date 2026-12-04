@@ -1,0 +1,15 @@
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\bin\Debug\net10.0\PracticaGit_Cristopher_Camacho.exe
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\bin\Debug\net10.0\PracticaGit_Cristopher_Camacho.deps.json
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\bin\Debug\net10.0\PracticaGit_Cristopher_Camacho.runtimeconfig.json
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\bin\Debug\net10.0\PracticaGit_Cristopher_Camacho.dll
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\bin\Debug\net10.0\PracticaGit_Cristopher_Camacho.pdb
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.AssemblyInfoInputs.cache
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.AssemblyInfo.cs
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.csproj.CoreCompileInputs.cache
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.dll
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\refint\PracticaGit_Cristopher_Camacho.dll
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.pdb
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\PracticaGit_Cristopher_Camacho.genruntimeconfig.cache
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\ref\PracticaGit_Cristopher_Camacho.dll
+C:\Users\crist\Documents\Exercicis Jaume\PracticaGit_Cristopher_Camacho\PracticaGit_Cristopher_Camacho\obj\Debug\net10.0\Practica.EA8131BC.Up2Date
