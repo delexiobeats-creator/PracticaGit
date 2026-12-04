@@ -5,7 +5,7 @@ namespace PracticaGit
     {
         static void Main(string[] args)
         {
-            Persona persona = new Persona("Cristopher");
+            Persona persona = new Persona("Cristopher", 20);
             Salutador salutador = new Salutador();
             salutador.Saluda(persona);
         }

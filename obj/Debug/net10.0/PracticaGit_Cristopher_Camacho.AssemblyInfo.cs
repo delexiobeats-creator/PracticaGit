@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PracticaGit_Cristopher_Camacho")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5ea89a758ad65a334992a6d9d1c1d5023b60c672")]
 [assembly: System.Reflection.AssemblyProductAttribute("PracticaGit_Cristopher_Camacho")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PracticaGit_Cristopher_Camacho")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
